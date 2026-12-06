@@ -16,6 +16,20 @@
 
 ***
 
+### 十二月
+
+* **[vol.189](docs/vol.189.md)**
+    <small>
+  * Ableton Live 13 即将发布
+  * Making Music
+  * Karim Beyrouti — 程序化生成与 Web 3D 实验
+  * CHIMERA VOCAL SYNTH - 基于物理建模的语音合成器
+  * 汉字笔顺
+  * Unlimited SVG Works - 百度 文心一言
+  * 小白兔白又白
+  * Ashes in the Wind - Sébastien Léger
+    </small>
+
 ### 十一月
 
 * **[vol.188](docs/vol.188.md)**

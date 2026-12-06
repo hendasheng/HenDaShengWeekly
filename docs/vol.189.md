@@ -1,8 +1,7 @@
 # 很大声周刊-vol.189
+![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.189/vol.189-cover.png)
 
 # Ableton Live 13 即将发布
-![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.189/ablrton-live13.png)
-
 ![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.189/ablrton-live13_01.png)
 
 [Ableton Live 13](https://www.ableton.com/zh-cn/live/) 即将发布。
@@ -26,6 +25,13 @@
 ![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.189/hanzipi.png)
 
 (｡◕‿◕｡)[汉字笔顺](https://www.hanzipi.com/)查询系统，可在线查询汉字的笔画顺序，包括笔顺动画以及笔顺分步演示等，帮助你更规范的书写汉字。
+
+# Unlimited SVG Works - 百度 文心一言
+![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.189/unlimited-svg.png)
+
+![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.190/unlimited-svg-case-studies-baidu.gif)
+
+[Unlimited SVG Works](https://unlimited-svg.github.io/?utm_source=chatgpt.com) 是百度文心多模态团队开源的图像矢量化模型，可以将照片、插画、截图、建筑图纸等转换为可编辑的 SVG 矢量图。
 
 # 小白兔白又白
 ![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.189/IMG_3527.jpeg)

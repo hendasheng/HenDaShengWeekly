@@ -362,6 +362,7 @@ const idePalettes = [
   '#2d1b2f', '#301934', '#2a2438', '#17202a', '#151515'
 ];
 
+let volumeRequest = 0;
 let iconImage = null;
 let rawIconSvg = '';
 let palettes = [];
@@ -376,7 +377,7 @@ document.getElementById('fileBtn').addEventListener('click', () => document.getE
 document.getElementById('fileInput').addEventListener('change', loadLocalFile);
 titleInput.addEventListener('input', draw);
 tocInput.addEventListener('input', draw);
-volInput.addEventListener('input', draw);
+volInput.addEventListener('input', () => { volumeRequest++; draw(); });
 controlIds.forEach(id => {
   document.getElementById(id).addEventListener('input', () => {
     syncControlValue(id);
@@ -385,10 +386,12 @@ controlIds.forEach(id => {
 });
 
 async function init() {
+  const initialRequest = volumeRequest;
   controlIds.forEach(syncControlValue);
   loadPalettes();
   await loadIcon();
   const latest = await findLatestVolume();
+  if (volumeRequest !== initialRequest) return;
   if (latest) {
     volInput.value = latest;
     await loadVolume(latest);
@@ -399,41 +402,52 @@ async function init() {
   }
 }
 
+async function readVolume(vol) {
+  const filename = 'vol.' + String(vol).padStart(2, '0') + '.md';
+  const res = await fetch('../../docs/' + filename, { cache: 'no-store' });
+  if (!res.ok) throw new Error('not found');
+  const markdown = await res.text();
+  if (!markdown.trim()) throw new Error('empty volume');
+  return { markdown, filename };
+}
+
 async function findLatestVolume() {
   for (let i = 300; i >= 1; i--) {
     try {
-      const res = await fetch('../../docs/vol.' + i + '.md', { cache: 'no-store' });
-      if (res.ok) return i;
+      await readVolume(i);
+      return i;
     } catch (e) {
-      return null;
+      // Missing and empty issues are not published volumes.
     }
   }
   return null;
 }
 
 async function loadVolume(rawVol) {
+  const request = ++volumeRequest;
   const vol = normalizeVol(rawVol);
   if (!vol) return;
 
   try {
-    const res = await fetch('../../docs/vol.' + vol + '.md', { cache: 'no-store' });
-    if (!res.ok) throw new Error('not found');
-    const markdown = await res.text();
-    applyMarkdown(markdown, 'vol.' + vol + '.md');
+    const { markdown, filename } = await readVolume(vol);
+    if (request !== volumeRequest) return;
+    applyMarkdown(markdown, filename);
   } catch (e) {
+    if (request !== volumeRequest) return;
     fileLabel.textContent = '无法读取 docs/vol.' + vol + '.md，可手动打开文件';
   }
 }
 
 function normalizeVol(value) {
   const match = String(value).match(/\d+/);
-  return match ? match[0] : '';
+  return match && Number(match[0]) > 0 ? String(Number(match[0])) : '';
 }
 
 function loadLocalFile(event) {
   const file = event.target.files[0];
   if (!file) return;
 
+  volumeRequest++;
   const reader = new FileReader();
   reader.onload = e => applyMarkdown(e.target.result, file.name);
   reader.readAsText(file);
