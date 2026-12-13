@@ -18,6 +18,17 @@
 
 ### 十二月
 
+* **[vol.190](docs/vol.190.md)**
+    <small>
+  * 从声音到唱片：唱片的生产过程
+  * Houdini 导出 SVG
+  * UE 5.9 发布
+  * Threejs + TSL 有机程序化纹理
+  * 心绞痛乐队 — 数学摇滚中的节奏设计
+  * 小白兔白又白
+  * Opera - M83
+    </small>
+
 * **[vol.189](docs/vol.189.md)**
     <small>
   * Ableton Live 13 即将发布
