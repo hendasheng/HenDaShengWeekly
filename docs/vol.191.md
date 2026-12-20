@@ -7,6 +7,15 @@
 ![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.191/Max%20Adventure%20Calendar%202026.png)
 > 希望这些 Patch 能为你带来灵感，激发你用 Max 进行自己的创作实验。每天来看看，下一份 Patch 就会揭晓！
 
+# Cloudflare 2026 年度回顾
+![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.191/Cloudflare-2026.png)
+
+[Cloudflare 2026 年度回顾](https://radar.cloudflare.com/zh-cn/year-in-review/2026)，从 Cloudflare 网络的视角看 2026 年互联网的变化。
+
+![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.191/Cloudflare-2026-01.png)
+
+一年之中可以发生很多事，尤其是以毫秒来衡量的时候。在互联网的规模上，变化持续不断且速度飞快，这正是 Cloudflare Radar 每年 12 月都会停下来回顾、问一问发生了什么变化的原因。
+
 # Cat Password - 猫咪密码生成器
 ![alt text](https://hendasheng-web.oss-cn-beijing.aliyuncs.com/Weekly/vol.191/catpassword.gif)
 

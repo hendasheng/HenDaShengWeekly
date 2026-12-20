@@ -21,6 +21,7 @@
 * **[vol.191](docs/vol.191.md)**
     <small>
   * Max 圣诞日历 - 每天一个声音/视觉实验
+  * Cloudflare 2026 年度回顾
   * Cat Password - 猫咪密码生成器
   * DeepSeek 发布新版本，V4.1-Flash-1214
   * procegen - 程序化内容生成集合
