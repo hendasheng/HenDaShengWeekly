@@ -18,6 +18,19 @@
 
 ### 十二月
 
+* **[vol.191](docs/vol.191.md)**
+    <small>
+  * Max 圣诞日历 - 每天一个声音/视觉实验
+  * Cat Password - 猫咪密码生成器
+  * DeepSeek 发布新版本，V4.1-Flash-1214
+  * procegen - 程序化内容生成集合
+  * TreeGen Studio
+  * Distance Functions - 距离函数合集
+  * Three.js
+  * 小白兔白又白
+  * Monkey Bee-Damon Albarn
+    </small>
+
 * **[vol.190](docs/vol.190.md)**
     <small>
   * 从声音到唱片：唱片的生产过程
